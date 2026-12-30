@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compact Advanced HTML</title>
+  <style>
+    body { font-family: system-ui; background: #0f172a; color: #f8fafc; display: grid; place-items: center; height: 100vh; margin: 0; }
+    .card { background: #1e293b; padding: 1.5rem; border-radius: 12px; width: 300px; border: 1px solid #334155; }
+    button { background: #38bdf8; border: none; padding: 0.4rem 0.8rem; border-radius: 6px; font-weight: bold; cursor: pointer; }
+    [popover], dialog { background: #1e293b; color: #fff; border: 1px solid #475569; border-radius: 8px; padding: 1rem; }
+    dialog::backdrop { background: rgba(0,0,0,0.6); backdrop-filter: blur(3px); }
+    details { margin-top: 1rem; border-top: 1px solid #334155; padding-top: 0.5rem; }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <button popovertarget="tip">Toggle Popover</button>
+    <button onclick="modal.showModal()">Open Modal</button>
+
+    <div id="tip" popover>Zero-JS popover! Click outside or press Esc to close.</div>
+
+    <details>
+      <summary>Native Accordion</summary>
+      <p style="font-size: 0.9rem; color: #94a3b8;">Built purely with HTML <code>&lt;details&gt;</code>.</p>
+    </details>
+  </div>
+
+  <dialog id="modal">
+    <p>Native Top-Layer Modal</p>
+    <form method="dialog"><button>Close</button></form>
+  </dialog>
+
+</body>
+</html>
+
